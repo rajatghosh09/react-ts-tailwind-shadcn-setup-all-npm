@@ -139,6 +139,11 @@ npm i react-redux
 npm i @reduxjs/toolkit
 ```
 
+## 🎨 Install React Loading Skeleton
+```bash
+npm i react-loading-skeleton
+```
+
 ### 3. Create a project with NextJS
 ```bash
 npx create-next-app@latest
